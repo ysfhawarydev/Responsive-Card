@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: radial-gradient(aliceblue, powderblue);
+  min-height: 100vh;
+}
+
+header h1 {
+  width: 100%;
+  font-size: 3rem;
+  font-family: 'Nunito', sans-serif;
+  color: whitesmoke;
+  background-color: rgb(11, 53, 107);
+  text-align: center;
+}
+
+header nav {
+  background-color: whitesmoke;
+  display: flex;
+  place-content: center;
+  justify-content: space-around;
+}
+
+a,
+a:visited {
+  color: #333;
+  font-family: monospace;
+  opacity: 0.7;
+  font-weight: lighter;
+}
+
+a:hover {
+  color: gray;
+  font-family: monospace;
+  opacity: 0.7;
+  font-weight: lighter;
+}
+
+a:active {
+  color: black;
+  font-family: monospace;
+  opacity: 0.7;
+  font-weight: lighter;
+}
+
+.bros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(400px, auto);
+  justify-self: center;
+  align-self: center;
+  gap: 20px;
+  margin: 4rem;
+}
+
+.bro {
+  background-color: rgba(165, 153, 153, 0.251);
+  display: grid;
+
+  border: 2px solid #333;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.bro img {
+  width: 100%;
+  height: auto;
+  border: 2px solid #333;
+  border-radius: 200px;
+}
+
+h3 {
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  opacity: 0.7;
+  text-align: center;
+  padding: 0.7rem;
+}
+
+.hawary h3 {
+  padding-top: 2.7rem;
+}
+
+q {
+  font-size: 1.3rem;
+  opacity: 0.6;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+footer h2 {
+  width: 100%;
+  font-size: 1.7rem;
+  font-family: 'Nunito', sans-serif;
+  color: whitesmoke;
+  background-color: rgb(11, 53, 107);
+  text-align: center;
+}
+
+@media screen and (max-width: 576px) {
+  .bros {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    position: sticky;
+    flex-grow: 1;
+    flex-shrink: 1;
+  }
+
+  .hawary {
+    order: 3;
+  }
+
+  .yassin {
+    order: 2;
+  }
+
+  .joe {
+    order: 1;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  .bros {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    position: sticky;
+    flex-grow: 1;
+    flex-shrink: 1;
+  }
+
+  .joe {
+    order: 3;
+  }
+
+  .hawary {
+    order: 2;
+  }
+
+  .yassin {
+    order: 1;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 922px) {
+  header nav {
+    display:none;
+  }
+
+  .bros {
+    display: flex;
+    flex-wrap:wrap;
+    position: sticky;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content:center;
+  }
+
+  .bro {
+    display:flex;
+    flex-direction: column;
+    width:33.333%;
+  }
+
+  .yassin {
+    order:3;
+  }
+
+  .joe {
+    order:1;
+  }
+
+  .hawary {
+    order:2;
+  }
+}
+
+@media screen and (min-width:922px) and (max-width:1200px) {
+  header nav {
+    display:none;
+  }
+
+  .bros {
+    display: flex;
+    flex-wrap:wrap;
+    position: sticky;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content:center;
+  }
+
+  .bro {
+    display:flex;
+    flex-direction: column;
+    width:33.333%;
+  }
+
+  .yassin {
+    order:1;
+  }
+
+  .joe {
+    order:2;
+  }
+
+  .hawary {
+    order:3;
+  }
+}
+
+@media screen and (min-width:1200px) {
+  header nav {
+    display:none;
+  }
+
+  .bros {
+    display: flex;
+    flex-wrap:nowrap;
+    position: sticky;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content:center;
+  }
+
+  .bro {
+    display:flex;
+    flex-direction: column;
+    width:33.333%;
+  }
+}
